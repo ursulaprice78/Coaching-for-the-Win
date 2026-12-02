@@ -1,0 +1,334 @@
+{
+  "title": "Coaching for the Win: Manager Leadership Through Safety Coaching.",
+  "lessons": [
+    {
+      "title": "Safety Leadership: Helping Each Other Succeed",
+      "block_count": 11
+    },
+    {
+      "title": "Ask–Tell–Ask: The Safety Conversation Framework",
+      "block_count": 14
+    },
+    {
+      "title": "Put Coaching into Practice: Real-World Applications",
+      "block_count": 16
+    }
+  ],
+  "blocks": [
+    {
+      "lesson": 1,
+      "block": 1,
+      "type": "image",
+      "variant": "hero",
+      "items": 1
+    },
+    {
+      "lesson": 1,
+      "block": 2,
+      "type": "text",
+      "variant": "heading paragraph",
+      "items": 1
+    },
+    {
+      "lesson": 1,
+      "block": 3,
+      "type": "text",
+      "variant": "paragraph",
+      "items": 1
+    },
+    {
+      "lesson": 1,
+      "block": 4,
+      "type": "list",
+      "variant": "numbered",
+      "items": 3
+    },
+    {
+      "lesson": 1,
+      "block": 5,
+      "type": "text",
+      "variant": "b",
+      "items": 1
+    },
+    {
+      "lesson": 1,
+      "block": 6,
+      "type": "multimedia",
+      "variant": "video",
+      "items": 1
+    },
+    {
+      "lesson": 1,
+      "block": 7,
+      "type": "text",
+      "variant": "heading paragraph",
+      "items": 1
+    },
+    {
+      "lesson": 1,
+      "block": 8,
+      "type": "interactive",
+      "variant": "accordion",
+      "items": 4
+    },
+    {
+      "lesson": 1,
+      "block": 9,
+      "type": "text",
+      "variant": "heading paragraph",
+      "items": 1
+    },
+    {
+      "lesson": 1,
+      "block": 10,
+      "type": "knowledgeCheck",
+      "variant": "multiple choice",
+      "items": 1
+    },
+    {
+      "lesson": 1,
+      "block": 11,
+      "type": "image",
+      "variant": "hero",
+      "items": 1
+    },
+    {
+      "lesson": 2,
+      "block": 1,
+      "type": "image",
+      "variant": "hero",
+      "items": 1
+    },
+    {
+      "lesson": 2,
+      "block": 2,
+      "type": "text",
+      "variant": "heading paragraph",
+      "items": 1
+    },
+    {
+      "lesson": 2,
+      "block": 3,
+      "type": "text",
+      "variant": "heading paragraph",
+      "items": 1
+    },
+    {
+      "lesson": 2,
+      "block": 4,
+      "type": "text",
+      "variant": "paragraph",
+      "items": 1
+    },
+    {
+      "lesson": 2,
+      "block": 5,
+      "type": "list",
+      "variant": "numbered",
+      "items": 3
+    },
+    {
+      "lesson": 2,
+      "block": 6,
+      "type": "interactive",
+      "variant": "tabs",
+      "items": 3
+    },
+    {
+      "lesson": 2,
+      "block": 7,
+      "type": "text",
+      "variant": "heading",
+      "items": 1
+    },
+    {
+      "lesson": 2,
+      "block": 8,
+      "type": "multimedia",
+      "variant": "video",
+      "items": 1
+    },
+    {
+      "lesson": 2,
+      "block": 9,
+      "type": "text",
+      "variant": "heading paragraph",
+      "items": 1
+    },
+    {
+      "lesson": 2,
+      "block": 10,
+      "type": "knowledgeCheck",
+      "variant": "matching",
+      "items": 1
+    },
+    {
+      "lesson": 2,
+      "block": 11,
+      "type": "text",
+      "variant": "heading paragraph",
+      "items": 1
+    },
+    {
+      "lesson": 2,
+      "block": 12,
+      "type": "knowledgeCheck",
+      "variant": "multiple choice",
+      "items": 1
+    },
+    {
+      "lesson": 2,
+      "block": 13,
+      "type": "image",
+      "variant": "hero",
+      "items": 1
+    },
+    {
+      "lesson": 2,
+      "block": 14,
+      "type": "text",
+      "variant": "paragraph",
+      "items": 1
+    },
+    {
+      "lesson": 3,
+      "block": 1,
+      "type": "image",
+      "variant": "hero",
+      "items": 1
+    },
+    {
+      "lesson": 3,
+      "block": 2,
+      "type": "text",
+      "variant": "heading paragraph",
+      "items": 1
+    },
+    {
+      "lesson": 3,
+      "block": 3,
+      "type": "list",
+      "variant": "numbered",
+      "items": 3
+    },
+    {
+      "lesson": 3,
+      "block": 4,
+      "type": "text",
+      "variant": "heading paragraph",
+      "items": 1
+    },
+    {
+      "lesson": 3,
+      "block": 5,
+      "type": "interactive",
+      "variant": "button",
+      "items": 1
+    },
+    {
+      "lesson": 3,
+      "block": 6,
+      "type": "text",
+      "variant": "heading",
+      "items": 1
+    },
+    {
+      "lesson": 3,
+      "block": 7,
+      "type": "text",
+      "variant": "paragraph",
+      "items": 1
+    },
+    {
+      "lesson": 3,
+      "block": 8,
+      "type": "image",
+      "variant": "hero",
+      "items": 1
+    },
+    {
+      "lesson": 3,
+      "block": 9,
+      "type": "interactive",
+      "variant": "button",
+      "items": 1
+    },
+    {
+      "lesson": 3,
+      "block": 10,
+      "type": "knowledgeCheck",
+      "variant": "multiple response",
+      "items": 1
+    },
+    {
+      "lesson": 3,
+      "block": 11,
+      "type": "text",
+      "variant": "heading paragraph",
+      "items": 1
+    },
+    {
+      "lesson": 3,
+      "block": 12,
+      "type": "text",
+      "variant": "heading paragraph",
+      "items": 1
+    },
+    {
+      "lesson": 3,
+      "block": 13,
+      "type": "interactive",
+      "variant": "accordion",
+      "items": 3
+    },
+    {
+      "lesson": 3,
+      "block": 14,
+      "type": "image",
+      "variant": "hero",
+      "items": 1
+    },
+    {
+      "lesson": 3,
+      "block": 15,
+      "type": "text",
+      "variant": "paragraph",
+      "items": 1
+    },
+    {
+      "lesson": 3,
+      "block": 16,
+      "type": "text",
+      "variant": "heading paragraph",
+      "items": 1
+    }
+  ],
+  "assets_referenced": [
+    "0ed91035-3245-468c-8456-4a.mp3",
+    "1a3ea866-abd8-4a8e-8b31-75.mp3",
+    "99e27174-cb34-4a12-9e56-d7.mp3",
+    "A4w2Ovin2AXy-MGi2JFtJw2gX3.png",
+    "ATA images.jpg",
+    "Ask–Tell–Ask Team Work.jpg",
+    "CLosing image Winning Thro.jpg",
+    "Coaching Demo with Audio.jpg",
+    "Coaching Demo with Audio.mp4",
+    "Coaching for the Win_ Safe.jpg",
+    "Practice the Coaching Conv.jpg",
+    "Safety Leadership_ Helping.jpg",
+    "Sharpening Coaching Skills.jpg",
+    "Winning_Through_Coaching_C.jpg",
+    "ai-captions-1795988825324.vtt",
+    "ai-captions-1795997515849.vtt",
+    "ask again.jpg",
+    "coaching_for_the_win_lesso.jpg",
+    "coaching_for_the_win_lesso.mp4",
+    "lesson 2 closing.jpg",
+    "small.png",
+    "tell.jpg"
+  ],
+  "notes": [
+    "One image block contains unused template paragraph: Finding a way / Where the road leads, I will go. Along the stark desert, across the wide plains, into the deep forests I will follow the call of the world and embrace its ferocious beauty. The hero image variant displays the authored caption instead.",
+    "Matching uses the five explicit title/matchTitle pairs; two entries have correct=false flags, which are inconsistent with the intended five pair matching structure."
+  ]
+}
